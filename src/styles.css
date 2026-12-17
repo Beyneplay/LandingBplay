@@ -649,7 +649,7 @@ html[lang="hy"] body { font-family: "Noto Sans Armenian", var(--font); }
   background: #fff;
 }
 
-.qr-card__code img {
+.qr-card__code > img {
   width: 148px;
   height: 148px;
   image-rendering: pixelated;
@@ -713,10 +713,25 @@ html[lang="hy"] body { font-family: "Noto Sans Armenian", var(--font); }
   min-height: 180px;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: space-between;
+  gap: 18px;
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 40%),
     linear-gradient(135deg, #1a1e2c, #12151f 58%, #1d1830);
+}
+
+.format-card .icon-box {
+  margin-bottom: 0;
+}
+
+.format-card__copy h3,
+.cabinet-card__copy h3 {
+  margin: 0 0 8px;
+}
+
+.format-card__copy p,
+.cabinet-card__copy p {
+  margin: 0;
 }
 
 .format-card h3,
@@ -1265,13 +1280,99 @@ html[lang="hy"] body { font-family: "Noto Sans Armenian", var(--font); }
 }
 
 @media (max-width: 767px) {
+  .container {
+    width: min(calc(100% - 32px), var(--container));
+  }
+
+  .section {
+    padding-block: 40px;
+  }
+
+  .watch {
+    padding-top: 32px;
+  }
+
+  .section-heading {
+    margin-bottom: 16px;
+  }
+
+  .section-heading p,
+  .watch .section-heading p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .hero-scroll {
+    margin-top: 4px;
+  }
+
+  .faq-cta {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 18px 16px;
+  }
+
+  .format-grid,
+  .cabinet-grid {
+    gap: 10px;
+  }
+
+  .format-card,
+  .cabinet-card {
+    min-height: 0;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    gap: 12px;
+    padding: 14px 14px;
+  }
+
+  .cabinet-card .icon-box {
+    margin-bottom: 0;
+  }
+
+  .format-card__copy h3,
+  .format-card h3,
+  .cabinet-card__copy h3,
+  .cabinet-card h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+  }
+
+  .format-card__copy p,
+  .format-card p,
+  .cabinet-card__copy p,
+  .cabinet-card p {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .hero .button-row {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .hero .button-row .btn {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 12px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
   .qr-row {
     grid-template-columns: 1fr 1fr;
   }
 
-  .qr-card__code img {
-    width: 120px;
-    height: 120px;
+  .qr-card__code > img {
+    width: 132px;
+    height: 132px;
+  }
+
+  .qr-card__mark {
+    display: none;
   }
 
   .hero-poster {
@@ -1279,8 +1380,69 @@ html[lang="hy"] body { font-family: "Noto Sans Armenian", var(--font); }
   }
 
   .store-buttons {
+    display: none;
+  }
+
+  .footer {
+    padding: 18px 0 16px;
+  }
+
+  .footer__grid {
+    gap: 12px;
+  }
+
+  .footer .brand,
+  .footer .brand img {
+    width: 118px;
+  }
+
+  .footer__brand p,
+  .footer__site {
+    display: none;
+  }
+
+  .footer nav {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .footer nav a {
+    grid-column: span 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 8px;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-pill);
+    background: rgba(22, 26, 38, 0.8);
+    font-size: 12px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .footer nav a:nth-child(n+4) {
+    grid-column: span 3;
+  }
+
+  .footer__legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 0;
+    padding-top: 10px;
+    border-top: 1px solid var(--color-line);
+  }
+
+  .footer__legal p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .footer__legal p:not(:last-child)::after {
+    content: "·";
+    margin: 0 7px;
+    color: rgba(126, 120, 144, 0.7);
   }
 
   .apply-types__grid,

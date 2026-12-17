@@ -6,7 +6,7 @@ import {
   catalogFormats,
   faq,
   partnershipTypes
-} from "./data.js?v=seo1";
+} from "./data.js?v=seo3";
 import {
   getLocale,
   groupedLocales,
@@ -30,7 +30,8 @@ const iconPaths = {
   trend: '<path d="M3 17 9 11l4 4 8-8"/><path d="M14 7h7v7"/>',
   users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
   instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8"/>',
-  whatsapp: '<path d="M4.2 19.8 5.5 16A8 8 0 1 1 8 18.4l-3.8 1.4Z"/><path d="M9 8.8c.2 3 2.3 5.1 5.2 5.9l1.1-1.1c.3-.3.7-.4 1.1-.2l1.3.6"/>'
+  whatsapp: '<path d="M4.2 19.8 5.5 16A8 8 0 1 1 8 18.4l-3.8 1.4Z"/><path d="M9 8.8c.2 3 2.3 5.1 5.2 5.9l1.1-1.1c.3-.3.7-.4 1.1-.2l1.3.6"/>',
+  phone: '<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>'
 };
 
 const renderIcon = (name) => `<svg viewBox="0 0 24 24" aria-hidden="true">${iconPaths[name] ?? iconPaths.trend}</svg>`;
@@ -61,11 +62,28 @@ function normalizeContactLinks() {
   });
 }
 
+function isIosDevice() {
+  return /iPhone|iPad|iPod/i.test(navigator.userAgent || "");
+}
+
+function isAndroidDevice() {
+  return /Android/i.test(navigator.userAgent || "");
+}
+
+function openStoreApp(event, store) {
+  const useNative =
+    (store.id === "ios" && isIosDevice()) ||
+    (store.id === "android" && isAndroidDevice());
+  if (!useNative || !store.nativeUrl) return;
+  event.preventDefault();
+  window.location.href = store.nativeUrl;
+}
+
 function renderStores() {
   const root = document.querySelector('[data-render="stores"]');
   if (!root) return;
   root.innerHTML = Object.values(STORES).map((store) => `
-    <a class="qr-card" href="${store.url}" target="_blank" rel="noopener noreferrer" aria-label="${t("aria.qr", { store: store.name })}">
+    <a class="qr-card" data-store="${store.id}" href="${store.url}" target="_blank" rel="noopener noreferrer" aria-label="${t("aria.qr", { store: store.name })}">
       <div class="qr-card__meta">
         <img class="qr-card__store-icon" src="${store.icon}" width="22" height="22" alt="" />
         <strong>${store.name}</strong>
@@ -78,6 +96,11 @@ function renderStores() {
       </div>
     </a>
   `).join("");
+  root.querySelectorAll("[data-store]").forEach((el) => {
+    const store = STORES[el.dataset.store];
+    if (!store) return;
+    el.addEventListener("click", (event) => openStoreApp(event, store));
+  });
 }
 
 function renderStoreButtons() {
@@ -99,8 +122,11 @@ function renderCatalog() {
   if (!root) return;
   root.innerHTML = catalogFormats.map((item) => `
     <article class="format-card">
-      <h3>${t(`catalog.${item.id}Title`)}</h3>
-      <p>${t(`catalog.${item.id}Desc`)}</p>
+      ${iconBox(item.icon)}
+      <div class="format-card__copy">
+        <h3>${t(`catalog.${item.id}Title`)}</h3>
+        <p>${t(`catalog.${item.id}Desc`)}</p>
+      </div>
     </article>
   `).join("");
 }
@@ -111,8 +137,10 @@ function renderCabinet() {
   root.innerHTML = cabinetFeatures.map((item) => `
     <article class="cabinet-card">
       ${iconBox(item.icon)}
-      <h3>${t(`cabinet.${item.id}Title`)}</h3>
-      <p>${t(`cabinet.${item.id}Desc`)}</p>
+      <div class="cabinet-card__copy">
+        <h3>${t(`cabinet.${item.id}Title`)}</h3>
+        <p>${t(`cabinet.${item.id}Desc`)}</p>
+      </div>
     </article>
   `).join("");
 }

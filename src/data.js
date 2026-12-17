@@ -21,6 +21,7 @@ export const STORES = {
     name: "App Store",
     hint: "iPhone и iPad",
     url: "https://apps.apple.com/kz/app/beyneplay/id6823565791?l=ru",
+    nativeUrl: "itms-apps://apps.apple.com/app/id6823565791",
     qr: "/public/assets/qr-ios.png",
     icon: "/public/assets/icon-app-store.svg"
   },
@@ -29,16 +30,17 @@ export const STORES = {
     name: "Google Play",
     hint: "Android",
     url: "https://play.google.com/store/apps/details?id=com.beyneplay.app",
+    nativeUrl: "market://details?id=com.beyneplay.app",
     qr: "/public/assets/qr-android.png",
     icon: "/public/assets/icon-google-play.svg"
   }
 };
 
 export const catalogFormats = [
-  { id: "film" },
-  { id: "series" },
-  { id: "show" },
-  { id: "vertical" }
+  { id: "film", icon: "clapper" },
+  { id: "series", icon: "screen" },
+  { id: "show", icon: "users" },
+  { id: "vertical", icon: "phone" }
 ];
 
 export const cabinetFeatures = [

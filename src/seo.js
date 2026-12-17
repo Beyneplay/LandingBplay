@@ -1,4 +1,4 @@
-import { CONTACTS, SITE, STORES, faq } from "./data.js?v=seo1";
+import { CONTACTS, SITE, STORES, faq } from "./data.js?v=seo2";
 import { getLocale, localeList, t } from "./i18n.js?v=faq1";
 
 const OG_LOCALE = {
