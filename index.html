@@ -3,275 +3,309 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#08090a" />
-    <title>BeynePlay — Short stories. Endless worlds.</title>
+    <meta name="theme-color" content="#0b0d14" />
     <meta
       name="description"
-      content="Короткие сериалы из Казахстана: эпизоды по 1–2 минуты, десятки серий и истории, ради которых хочется свайпнуть ещё раз. Безопасно. Без рекламы. Твоё."
+      content="BeynePlay — фильмы, сериалы и шоу. Скачайте приложение по QR и размещайте свой контент на платформе."
     />
-    <link rel="canonical" href="https://beyneplay.kz/" />
-
-    <meta property="og:site_name" content="BeynePlay" />
-    <meta property="og:locale" content="ru_KZ" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://beyneplay.kz/" />
-    <meta property="og:title" content="BeynePlay — Short stories. Endless worlds." />
+    <meta property="og:title" content="BeynePlay — смотрите и размещайте контент" />
     <meta
       property="og:description"
-      content="Короткие сериалы из Казахстана: эпизоды по 1–2 минуты, десятки серий и истории, ради которых хочется свайпнуть ещё раз. Безопасно. Без рекламы. Твоё."
+      content="Приложение в App Store и Google Play. Авторам и правообладателям — размещение, аналитика и монетизация."
     />
-    <meta property="og:image" content="https://beyneplay.kz/public/assets/og-image.jpg" />
-    <meta property="og:image:secure_url" content="https://beyneplay.kz/public/assets/og-image.jpg" />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1024" />
-    <meta property="og:image:height" content="537" />
-    <meta property="og:image:alt" content="BeynePlay — Short stories. Endless worlds." />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="BeynePlay — Short stories. Endless worlds." />
-    <meta
-      name="twitter:description"
-      content="Короткие сериалы из Казахстана: эпизоды по 1–2 минуты, десятки серий и истории, ради которых хочется свайпнуть ещё раз. Безопасно. Без рекламы. Твоё."
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/public/assets/logo-gradient.png" />
+    <title>BeynePlay — фильмы, сериалы и шоу</title>
+    <link rel="icon" href="/public/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&family=Noto+Sans:wght@400;700&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Thai:wght@400;700&family=Noto+Sans+Georgian:wght@400;700&family=Noto+Sans+Armenian:wght@400;700&display=swap"
+      rel="stylesheet"
     />
-    <meta name="twitter:image" content="https://beyneplay.kz/public/assets/og-image.jpg" />
-    <meta name="twitter:image:alt" content="BeynePlay — Short stories. Endless worlds." />
-
-    <link rel="icon" href="/public/assets/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/svg+xml" href="/public/assets/favicon-dark.svg" media="(prefers-color-scheme: dark)" />
-    <link rel="icon" type="image/svg+xml" href="/public/assets/favicon-light.svg" media="(prefers-color-scheme: light)" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/public/assets/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/public/assets/favicon-16x16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/public/assets/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
-
-    <link rel="preload" as="image" href="/public/assets/beyneplay-logo.png" />
-    <link rel="preload" as="image" href="/public/assets/hero-phones.png" />
-    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="stylesheet" href="/src/styles.css?v=rail2" />
   </head>
   <body>
     <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="BeynePlay, к началу страницы">
-        <img src="/public/assets/beyneplay-logo.png" width="220" height="56" alt="BeynePlay" />
+      <a class="brand" href="#top" data-i18n-aria="aria.brandHome" aria-label="BeynePlay, к началу страницы">
+        <img src="/public/assets/logo-gradient.svg" width="200" height="48" alt="BeynePlay" />
       </a>
-      <nav class="desktop-nav" aria-label="Основная навигация">
-        <a href="#about">О проекте</a>
-        <a href="#beyneplay">Что такое</a>
-        <a href="#partners">Партнёрам</a>
-        <a href="#faq">FAQ</a>
+      <nav class="desktop-nav" data-i18n-aria="aria.navMain" aria-label="Основная навигация">
+        <a href="#download" data-i18n="nav.download">Скачать</a>
+        <a href="#watch" data-i18n="nav.catalog">Каталог</a>
+        <a href="#creators" data-i18n="nav.creators">Авторам</a>
+        <a href="#cabinet" data-i18n="nav.cabinet">Кабинет</a>
+        <a href="#apply" data-i18n="nav.apply">Заявка</a>
+        <a href="#contact" data-i18n="nav.contacts">Контакты</a>
       </nav>
-      <a class="header-cta" href="#contact">Связаться с нами</a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-button>
-        <span></span><span></span>
-        <span class="sr-only">Открыть меню</span>
-      </button>
+      <div class="header-actions">
+        <div class="lang" data-lang>
+          <button class="lang__button" type="button" data-lang-button data-i18n-aria="aria.lang" aria-expanded="false" aria-haspopup="listbox">
+            <span data-lang-current>RU</span>
+          </button>
+          <div class="lang__menu" hidden data-lang-menu></div>
+        </div>
+        <a class="header-cta" href="https://beyneplay.com" target="_blank" rel="noopener noreferrer" data-i18n="nav.watch">Смотреть</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-button>
+          <span></span><span></span>
+          <span class="sr-only" data-i18n="aria.openMenu">Открыть меню</span>
+        </button>
+      </div>
     </header>
 
     <div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
-      <nav aria-label="Мобильная навигация">
-        <a href="#about">О проекте</a>
-        <a href="#beyneplay">Что такое</a>
-        <a href="#partners">Партнёрам</a>
-        <a href="#faq">FAQ</a>
-        <a class="mobile-menu__cta" href="#contact">Связаться с нами</a>
+      <nav data-i18n-aria="aria.navMobile" aria-label="Мобильная навигация">
+        <a href="#download" data-i18n="nav.download">Скачать</a>
+        <a href="#watch" data-i18n="nav.catalog">Каталог</a>
+        <a href="#creators" data-i18n="nav.creators">Авторам</a>
+        <a href="#cabinet" data-i18n="nav.cabinet">Кабинет</a>
+        <a href="#apply" data-i18n="nav.apply">Заявка</a>
+        <a href="#contact" data-i18n="nav.contacts">Контакты</a>
+        <a class="mobile-menu__cta" href="https://beyneplay.com" target="_blank" rel="noopener noreferrer" data-i18n="nav.watchSite">Смотреть на сайте</a>
       </nav>
     </div>
 
     <main>
-      <section class="hero section" id="about" aria-labelledby="hero-title">
+      <section class="hero section" id="download" aria-labelledby="hero-title">
         <span class="anchor-target" id="top" aria-hidden="true"></span>
-        <video
-          class="hero__bg"
-          data-hero-bg
-          src="/public/assets/mascot-swipe.mp4"
-          muted
-          playsinline
-          preload="none"
-        ></video>
-        <div class="hero__grid container-wide">
-          <div class="hero__copy">
-            <h1 id="hero-title">BeynePlay —<br /><span>платформа коротких сериалов из Казахстана</span></h1>
-            <p class="hero__lead">
-              Мы объединяем локальный контент, технологическую платформу, дистрибуцию, аналитику и монетизацию в одной экосистеме.
-            </p>
-            <p class="hero__support">Локальные истории. Mobile-first формат.<br /><span class="copy-desktop">Система для создания, проверки спроса и масштабирования контента.</span></p>
-            <div class="button-row">
-              <a class="btn btn--primary" href="#contact">Обсудить партнёрство <span aria-hidden="true">↗</span></a>
-              <a class="btn btn--secondary contact-link" data-contact="instagram" href="https://www.instagram.com/beyneplay/"> <span data-icon="instagram"></span> Instagram</a>
+        <div class="hero__stage">
+          <div class="hero__grid container">
+            <div class="hero__copy">
+              <p class="hero__kicker" data-i18n="hero.kicker">Приложение BeynePlay</p>
+              <h1 id="hero-title" data-i18n="hero.title">Скачайте и смотрите</h1>
+              <p class="hero__lead" data-i18n="hero.lead">
+                Наведите камеру на QR — откроется App Store или Google Play.
+                Или просто нажмите на карточку.
+              </p>
+              <div class="button-row">
+                <a class="btn btn--primary" href="https://beyneplay.com" target="_blank" rel="noopener noreferrer" data-i18n="hero.watchSite">Смотреть на сайте</a>
+                <a class="btn btn--ghost" href="#apply" data-i18n="hero.becomePartner">Стать партнёром</a>
+              </div>
+              <p class="hero__formats" data-i18n="hero.formats">Фильмы · Сериалы · Шоу · Вертикальные истории</p>
+              <div class="store-buttons" data-render="storeButtons"></div>
             </div>
-          </div>
-          <div class="hero__visual" aria-hidden="true">
-            <img src="/public/assets/hero-phones.png" width="834" height="862" alt="" />
+            <div class="qr-row" data-render="stores"></div>
           </div>
         </div>
-        <div class="hero-facts container" data-render="heroFacts"></div>
-      </section>
 
-      <section class="section why" id="why-now" aria-labelledby="why-title">
-        <div class="container section-grid section-grid--why">
-          <div class="section-copy reveal">
-            <h2 id="why-title">Короткие сериалы превращаются в глобальную категорию развлечений</h2>
-            <p>Microdrama — короткие сериализованные истории, рассчитанные прежде всего на мобильное потребление. Категория быстро растёт и уже формирует отдельный рынок внутри digital entertainment.</p>
-          </div>
-          <div class="fact-cards reveal" data-render="marketFacts"></div>
-        </div>
-        <div class="sources container reveal" data-render="sources"></div>
-      </section>
-
-      <section class="section opportunity" id="opportunity" aria-labelledby="opportunity-title">
-        <div class="container-wide opportunity__top">
-          <div class="section-copy reveal">
-            <h2 id="opportunity-title">Локальные истории.<br /><span>Глобальный потенциал.</span></h2>
-            <p><span class="copy-desktop">Глобальный формат уже доказал спрос. Наша задача — построить локальную модель вокруг Казахстана: создавать истории, близкие аудитории по языку и культурному контексту, проверять их спрос и масштабировать лучшие проекты.</span><span class="copy-mobile">Строим экранную экосистему вокруг Казахстана: для своей аудитории и с потенциалом на мир.</span></p>
-          </div>
-          <div class="opportunity__visual reveal" aria-hidden="true">
-            <img src="/public/assets/opportunity-visual.png" width="806" height="541" alt="" loading="lazy" />
+        <div class="hero-rail" aria-hidden="true">
+          <div class="hero-rail__track">
+            <article class="hero-poster hero-poster--film"><span data-i18n="rail.films">Фильмы</span></article>
+            <article class="hero-poster hero-poster--series"><span data-i18n="rail.series">Сериалы</span></article>
+            <article class="hero-poster hero-poster--show"><span data-i18n="rail.shows">Шоу</span></article>
+            <article class="hero-poster hero-poster--vertical"><span data-i18n="rail.vertical">Вертикальные</span></article>
+            <article class="hero-poster hero-poster--film-b"><span data-i18n="rail.films">Фильмы</span></article>
+            <article class="hero-poster hero-poster--series-b"><span data-i18n="rail.series">Сериалы</span></article>
+            <article class="hero-poster hero-poster--show-b"><span data-i18n="rail.shows">Шоу</span></article>
+            <article class="hero-poster hero-poster--vertical-b"><span data-i18n="rail.vertical">Вертикальные</span></article>
+            <article class="hero-poster hero-poster--film"><span data-i18n="rail.films">Фильмы</span></article>
+            <article class="hero-poster hero-poster--series"><span data-i18n="rail.series">Сериалы</span></article>
+            <article class="hero-poster hero-poster--show"><span data-i18n="rail.shows">Шоу</span></article>
+            <article class="hero-poster hero-poster--vertical"><span data-i18n="rail.vertical">Вертикальные</span></article>
+            <article class="hero-poster hero-poster--film-b"><span data-i18n="rail.films">Фильмы</span></article>
+            <article class="hero-poster hero-poster--series-b"><span data-i18n="rail.series">Сериалы</span></article>
+            <article class="hero-poster hero-poster--show-b"><span data-i18n="rail.shows">Шоу</span></article>
+            <article class="hero-poster hero-poster--vertical-b"><span data-i18n="rail.vertical">Вертикальные</span></article>
           </div>
         </div>
-        <div class="container card-grid card-grid--three reveal" data-render="opportunities"></div>
+
+        <a class="hero-scroll" href="#watch">
+          <span data-i18n="nav.catalog">Каталог</span>
+          <span class="hero-scroll__chev" aria-hidden="true"></span>
+        </a>
       </section>
 
-      <section class="section what" id="beyneplay" aria-labelledby="beyneplay-title">
+      <section class="section watch" id="watch" aria-labelledby="watch-title">
         <div class="container">
-          <div class="split-heading reveal">
-            <div>
-              <h2 id="beyneplay-title">BeynePlay —<br /><span>не просто ещё один онлайн-кинотеатр</span></h2>
+          <div class="section-heading reveal">
+            <h2 id="watch-title" data-i18n="watch.title">Фильмы, сериалы и шоу</h2>
+            <p data-i18n-html="watch.lead">
+              На
+              <a href="https://beyneplay.com" target="_blank" rel="noopener noreferrer">beyneplay.com</a>
+              каталог горизонтальный: кино, сериалы и шоу. В приложении — тот же мир плюс вертикальные истории.
+            </p>
+          </div>
+          <div class="format-grid reveal" data-render="catalogFormats"></div>
+        </div>
+      </section>
+
+      <section class="section creators" id="creators" aria-labelledby="creators-title">
+        <div class="container creators__layout reveal">
+          <div>
+            <h2 id="creators-title" data-i18n="creators.title">Если у вас есть права — можно предложить контент</h2>
+            <p data-i18n="creators.p1">
+              Авторы, студии и правообладатели могут загрузить на BeynePlay фильмы, сериалы, шоу
+              и вертикальные сериалы. Мы помогаем донести каталог до зрителей и выстроить аккуратную модель дохода с просмотров.
+            </p>
+            <p data-i18n="creators.p2">
+              Открыты к партнёрам из большинства стран. Участвовать могут юридические лица
+              и совершеннолетние физические лица — после рассмотрения заявки и при наличии прав на материал.
+            </p>
+          </div>
+          <ul class="creators__notes">
+            <li data-i18n="creators.n1">Нужны права на показ, а не «просто ролик из интернета».</li>
+            <li data-i18n="creators.n2">Партнёрство подтверждаем индивидуально, без автоматических обещаний дохода.</li>
+            <li data-i18n="creators.n3">18+ для физических лиц. Для компаний — по реквизитам организации.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section cabinet" id="cabinet" aria-labelledby="cabinet-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2 id="cabinet-title" data-i18n="cabinet.title">Кабинет партнёра</h2>
+            <p data-i18n="cabinet.lead">
+              Не публичная админ-панель сайта, а ваш рабочий кабинет: каталог, цифры и выплаты в одном месте.
+            </p>
+          </div>
+          <div class="cabinet-grid reveal" data-render="cabinet"></div>
+        </div>
+      </section>
+
+      <section class="section apply" id="apply" aria-labelledby="apply-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2 id="apply-title" data-i18n="apply.title">Заявка на партнёрство</h2>
+            <p data-i18n="apply.lead">Расскажите о себе и о контенте. Ответ на email — в течение 3–5 рабочих дней.</p>
+          </div>
+
+          <div class="apply-layout reveal">
+            <form class="apply-form" data-apply-form>
+              <fieldset class="apply-types">
+                <legend data-i18n="apply.typeLegend">Тип партнёрства</legend>
+                <div class="apply-types__grid" data-render="partnershipTypes"></div>
+                <input type="hidden" name="partnershipType" value="person" required />
+              </fieldset>
+
+              <label>
+                <span data-i18n="apply.name">Контактное лицо (ФИО) *</span>
+                <input type="text" name="name" autocomplete="name" required placeholder="Фамилия Имя Отчество" data-i18n-placeholder="apply.namePh" />
+              </label>
+              <div class="apply-form__row">
+                <label>
+                  <span data-i18n="apply.email">Email *</span>
+                  <input type="email" name="email" autocomplete="email" required placeholder="name@studio.com" />
+                </label>
+                <label>
+                  <span data-i18n="apply.phone">Телефон *</span>
+                  <input type="tel" name="phone" autocomplete="tel" required placeholder="+7 700 000 00 00" />
+                </label>
+              </div>
+              <label>
+                <span data-i18n="apply.studio">Название бренда / студии</span>
+                <input type="text" name="studio" autocomplete="organization" placeholder="BeyneStudio" />
+              </label>
+              <label>
+                <span data-i18n="apply.city">Страна / город</span>
+                <input type="text" name="city" autocomplete="address-level2" placeholder="Казахстан, Алматы" data-i18n-placeholder="apply.cityPh" />
+              </label>
+              <label>
+                <span data-i18n="apply.portfolio">Ссылка на портфолио / соцсети</span>
+                <input type="url" name="portfolio" placeholder="https://" />
+              </label>
+              <label>
+                <span data-i18n="apply.desc">Описание деятельности *</span>
+                <textarea name="description" rows="5" required placeholder="Какой контент, на какие права, для какой аудитории..." data-i18n-placeholder="apply.descPh"></textarea>
+              </label>
+              <p class="apply-note" data-i18n="apply.note">
+                Отправляя заявку, вы подтверждаете, что вам есть 18 лет (для физлица) и что указанный контент принадлежит вам
+                или вы вправе им распоряжаться.
+              </p>
+              <button class="btn btn--primary" type="submit" data-i18n="apply.submit">Отправить заявку</button>
+            </form>
+
+            <div class="apply-form__success" hidden data-apply-success>
+              <h3 data-i18n="apply.successTitle">Заявка отправлена</h3>
+              <p data-i18n="apply.successText">Мы получили данные и ответим на email в течение 3–5 рабочих дней.</p>
+              <button class="btn btn--primary" type="button" data-apply-reset data-i18n="apply.reset">Отправить ещё одну</button>
             </div>
-            <p><span class="copy-desktop">BeynePlay — это digital-платформа и бизнес-система вокруг коротких сериалов. Мы соединяем производство контента, проверку спроса, просмотр, данные и коммерческую модель в одном цикле.</span><span class="copy-mobile">Мы объединяем производство контента, проверку спроса, аналитику и дистрибуцию в одном цикле. Это делает проекты точнее, быстрее и выгоднее.</span></p>
-          </div>
-          <div class="card-grid card-grid--four reveal" data-render="whatCards"></div>
-        </div>
-      </section>
 
-      <section class="section ecosystem" id="ecosystem" aria-labelledby="ecosystem-title">
-        <div class="container-wide ecosystem__layout">
-          <div class="section-copy reveal">
-            <h2 id="ecosystem-title">Одна система — шесть взаимосвязанных направлений</h2>
-            <p>Каждый слой усиливает следующий: от создания и упаковки контента до его дистрибуции, анализа и монетизации. Вместе они собираются в BeynePlay как единый цикл.</p>
-            <a class="btn btn--outline" href="#partners">Подробнее о каждом направлении <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="ecosystem__cards reveal">
-            <div class="ecosystem__grid" data-render="ecosystem"></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section partners" id="partners" aria-labelledby="partners-title">
-        <div class="container-wide partners__layout">
-          <div class="section-copy reveal">
-            <h2 id="partners-title">Мы строим платформу вместе с локальной индустрией</h2>
-            <p><span class="copy-desktop">BeynePlay создаёт для студий, авторов и правообладателей инфраструктуру, которая помогает не только выпускать контент, но и понимать его аудиторию, распространять его и строить вокруг него устойчивую коммерческую модель.</span><span class="copy-mobile">BeynePlay объединяет технологии, аудиторию и экспертизу, чтобы локальные истории находили своего зрителя — в Казахстане и за его пределами.</span></p>
-            <div class="button-row button-row--partners">
-              <a class="btn btn--primary" href="#contact">Обсудить партнёрство</a>
-              <a class="btn btn--secondary contact-link" data-contact="instagram" href="https://www.instagram.com/beyneplay/"><span data-icon="instagram"></span> Instagram</a>
-              <a class="btn btn--secondary contact-link" data-contact="whatsapp" href="https://wa.me/77760100996"><span data-icon="whatsapp"></span> WhatsApp</a>
-            </div>
-          </div>
-          <div class="benefit-grid reveal" data-render="benefits"></div>
-        </div>
-      </section>
-
-      <section class="section team" id="team" aria-labelledby="team-title">
-        <div class="container-wide team__panel reveal">
-          <div class="section-copy">
-            <h2 id="team-title">Команда<br /><span>BeynePlay</span></h2>
-            <p><span class="copy-desktop">Команда развивает несколько направлений проекта параллельно: технологическую платформу, контент и студийную модель, продукт и дизайн, аналитику, маркетинг и партнёрства.</span><span class="copy-mobile">Команда развивает платформу, контент, дизайн, аналитику и партнёрства параллельно.</span></p>
-          </div>
-          <div class="team__cards" data-render="team"></div>
-          <aside class="team-note">
-            <span data-icon="shield"></span>
-            <p>На этой стадии инвестор и партнёр должны видеть не большую оргструктуру, а понятное распределение ответственности и способность команды закрывать ключевые риски проекта.</p>
-          </aside>
-        </div>
-      </section>
-
-      <section class="section faq" id="faq" aria-labelledby="faq-title">
-        <div class="container faq__wrap reveal">
-          <h2 id="faq-title">Частые вопросы</h2>
-          <p class="faq__intro">Ключевые ответы о платформе, рынке и возможностях сотрудничества.</p>
-          <div class="accordion" data-render="faq"></div>
-          <div class="faq-cta">
-            <span data-icon="users"></span>
-            <p>Готовы обсудить партнёрство?</p>
-            <a class="btn btn--primary" href="#contact">Связаться с нами</a>
+            <aside class="apply-aside">
+              <article class="apply-aside__card">
+                <h3 data-i18n="apply.benefitsTitle">Что вы получите</h3>
+                <ul class="apply-benefits" data-render="applyBenefits"></ul>
+              </article>
+              <article class="apply-aside__card">
+                <h3 data-i18n="apply.termsTitle">Сроки рассмотрения</h3>
+                <p data-i18n-html="apply.termsText">Каждую заявку смотрим отдельно. Ответ приходит на email в течение <strong>3–5 рабочих дней</strong>.</p>
+              </article>
+            </aside>
           </div>
         </div>
       </section>
 
       <section class="section contact" id="contact" aria-labelledby="contact-title">
         <div class="container contact__wrap reveal">
-          <h2 id="contact-title">Давайте обсудим,<br /><span>что мы можем</span><br /><span>построить вместе</span></h2>
-          <p>Мы открыты к диалогу со студиями, авторами, правообладателями, технологическими и коммерческими партнёрами, а также инвесторами.</p>
+          <h2 id="contact-title" data-i18n="contact.title">Контакты</h2>
+          <p data-i18n="contact.lead">Напишите нам — ответим по почте или в мессенджерах.</p>
           <div class="contact-grid" data-render="contacts"></div>
-          <button class="btn btn--primary contact__main" type="button" data-callback-open>Связаться с нами</button>
+          <button class="btn btn--primary" type="button" data-callback-open data-i18n="contact.callback">Обратный звонок</button>
         </div>
       </section>
     </main>
 
-    <footer class="footer container">
-      <a class="brand" href="#top" aria-label="BeynePlay, к началу страницы">
-        <img src="/public/assets/beyneplay-logo.png" width="220" height="56" alt="BeynePlay" loading="lazy" />
-      </a>
-      <nav aria-label="Навигация в футере">
-        <a href="#about">О проекте</a>
-        <a href="#partners">Партнёрам</a>
-        <a href="#team">Команда</a>
-        <a href="#faq">FAQ</a>
-      </nav>
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="https://beyneplay.com" target="_blank" rel="noopener noreferrer" data-i18n-aria="aria.platform" aria-label="BeynePlay, открыть платформу">
+            <img src="/public/assets/logo-gradient.svg" width="180" height="44" alt="BeynePlay" loading="lazy" />
+          </a>
+          <p data-i18n="footer.tagline">Платформа: фильмы, сериалы, микродрамы и шорт-сериалы.</p>
+          <a class="footer__site" href="https://beyneplay.com" target="_blank" rel="noopener noreferrer">beyneplay.com</a>
+        </div>
+        <nav data-i18n-aria="aria.footerNav" aria-label="Навигация в футере">
+          <a href="#download" data-i18n="nav.download">Скачать</a>
+          <a href="#creators" data-i18n="nav.creators">Авторам</a>
+          <a href="#apply" data-i18n="nav.apply">Заявка</a>
+          <a href="https://beyneplay.com" target="_blank" rel="noopener noreferrer" data-i18n="nav.watch">Смотреть</a>
+        </nav>
+        <div class="footer__legal">
+          <p data-i18n="footer.product">Продукт VÉLOMORIS LLP</p>
+          <p data-i18n="footer.city">Казахстан, Астана</p>
+          <p>BIN: 260840024276</p>
+          <p>DUNS: 933910743</p>
+          <p>© 2026 VÉLOMORIS LLP</p>
+        </div>
+      </div>
     </footer>
 
     <div class="callback-modal" hidden data-callback-modal>
       <div class="callback-modal__backdrop" data-callback-close></div>
       <div class="callback-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="callback-title">
-        <button class="callback-modal__close" type="button" data-callback-close aria-label="Закрыть">
+        <button class="callback-modal__close" type="button" data-callback-close data-i18n-aria="aria.close" aria-label="Закрыть">
           <span aria-hidden="true">×</span>
         </button>
-        <div class="callback-modal__media">
-          <video
-            data-callback-video
-            src="/public/assets/mascot-smartphone.mp4"
-            muted
-            loop
-            playsinline
-            preload="metadata"
-          ></video>
-        </div>
         <div class="callback-modal__content">
           <form class="callback-form" data-callback-form>
-            <h2 id="callback-title">Обратный звонок</h2>
-            <p>Оставьте контакты — мы свяжемся с вами, чтобы обсудить партнёрство.</p>
+            <h2 id="callback-title" data-i18n="callback.title">Обратный звонок</h2>
+            <p data-i18n="callback.lead">Оставьте контакты — мы свяжемся с вами.</p>
             <label>
-              <span>Имя</span>
-              <input type="text" name="name" autocomplete="name" required placeholder="Как к вам обращаться" />
+              <span data-i18n="callback.name">Имя</span>
+              <input type="text" name="name" autocomplete="name" required placeholder="Как к вам обращаться" data-i18n-placeholder="callback.namePh" />
             </label>
             <label>
-              <span>Логин</span>
-              <input type="text" name="login" autocomplete="username" required placeholder="Telegram или другой логин" />
+              <span data-i18n="callback.login">Логин</span>
+              <input type="text" name="login" autocomplete="username" required placeholder="Telegram или другой логин" data-i18n-placeholder="callback.loginPh" />
             </label>
             <label>
-              <span>Тел. номер</span>
+              <span data-i18n="callback.phone">Тел. номер</span>
               <input type="tel" name="phone" autocomplete="tel" required placeholder="+7 700 000 00 00" />
             </label>
             <label>
-              <span>Описание</span>
-              <textarea name="description" rows="4" required placeholder="Коротко о запросе или предложении"></textarea>
+              <span data-i18n="callback.desc">Описание</span>
+              <textarea name="description" rows="4" required placeholder="Коротко о запросе" data-i18n-placeholder="callback.descPh"></textarea>
             </label>
-            <button class="btn btn--primary" type="submit">Отправить</button>
+            <button class="btn btn--primary" type="submit" data-i18n="callback.send">Отправить</button>
           </form>
           <div class="callback-form__success" hidden data-callback-success>
-            <h2>Заявка отправлена</h2>
-            <p>Мы получили ваши данные и свяжемся с вами.</p>
-            <button class="btn btn--primary" type="button" data-callback-close>Закрыть</button>
+            <h2 data-i18n="callback.successTitle">Заявка отправлена</h2>
+            <p data-i18n="callback.successText">Мы получили ваши данные и свяжемся с вами.</p>
+            <button class="btn btn--primary" type="button" data-callback-close data-i18n="callback.close">Закрыть</button>
           </div>
         </div>
       </div>
     </div>
 
-    <button class="scroll-top" type="button" data-scroll-top hidden aria-label="Наверх">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <path d="M12 5v14M6 11l6-6 6 6" />
-      </svg>
-    </button>
-
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/main.js?v=dust1"></script>
   </body>
 </html>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <linearGradient id="vbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16324A"/>
+      <stop offset="1" stop-color="#221848"/>
+    </linearGradient>
+    <radialGradient id="vg" cx="30%" cy="18%" r="48%">
+      <stop offset="0" stop-color="#79B3F3" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#79B3F3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vphone" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#2B2A6A"/>
+      <stop offset="1" stop-color="#6B5CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#vbg)"/>
+  <rect width="480" height="300" fill="url(#vg)"/>
+  <rect x="178" y="36" width="124" height="228" rx="28" fill="#10131C" stroke="#8F84FF" stroke-opacity=".5"/>
+  <rect x="186" y="52" width="108" height="196" rx="18" fill="url(#vphone)"/>
+  <path d="M218 118c22-34 52-34 74 0" stroke="#E8AFD2" stroke-width="10" stroke-linecap="round" opacity=".7"/>
+  <path d="M240 156l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#F7F4EF"/>
+  <path d="M96 64c36-6 58 22 50 56" stroke="#C4B8FF" stroke-width="16" stroke-linecap="round" opacity=".4"/>
+  <path d="M68 210l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#79B3F3"/>
+  <circle cx="400" cy="72" r="5" fill="#E8AFD2"/>
+  <circle cx="428" cy="188" r="3" fill="#fff" opacity=".45"/>
+</svg>

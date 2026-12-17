@@ -4,145 +4,80 @@ export const CONTACTS = {
   email: "info@beyneplay.com"
 };
 
-export const heroFacts = [
-  { icon: "trend", title: "$11B+", description: "Глобальный рынок microdrama в 2025 году" },
-  { icon: "phone", title: "Mobile-first", description: "Контент создаётся и смотрится на смартфоне" },
-  { icon: "users", title: "Local stories", description: "Казахстанские авторы, актёры и продакшены" }
-];
-
-export const marketFacts = [
-  { icon: "globe", title: "$11 млрд", description: "Оценка глобальной выручки microdrama в 2025 году по данным Omdia." },
-  { icon: "trend", title: "$14 млрд", description: "Прогноз глобальной выручки категории к концу 2026 года по данным Omdia." },
-  { icon: "star", title: "Из ниши в mainstream", description: "Sensor Tower описывает short-drama apps как быстро растущую глобальную mobile-first категорию." }
-];
-
-export const sources = [
-  {
-    label: "Omdia — Microdramas overtake streamers on mobile engagement (2026)",
-    url: "https://www.businesswire.com/news/home/20260222198738/en/Microdramas-Overtake-Streamers-on-Mobile-Engagement-Says-Omdia"
+export const STORES = {
+  ios: {
+    id: "ios",
+    name: "App Store",
+    hint: "iPhone и iPad",
+    url: "https://apps.apple.com/kz/app/beyneplay/id6823565791?l=ru",
+    qr: "/public/assets/qr-ios.png",
+    icon: "/public/assets/icon-app-store.svg"
   },
-  {
-    label: "Sensor Tower — State of Short Drama Apps 2026",
-    url: "https://sensortower.com/blog/state-of-short-drama-apps-2026-report"
+  android: {
+    id: "android",
+    name: "Google Play",
+    hint: "Android",
+    url: "https://play.google.com/store/apps/details?id=com.beyneplay.app",
+    qr: "/public/assets/qr-android.png",
+    icon: "/public/assets/icon-google-play.svg"
   }
+};
+
+export const catalogFormats = [
+  { id: "film" },
+  { id: "series" },
+  { id: "show" },
+  { id: "vertical" }
 ];
 
-export const opportunities = [
-  {
-    title: "Локальный контент",
-    description: "Истории, авторы, актёры и IP из региона — не адаптация глобального каталога, а контент, который изначально создаётся для местной аудитории.",
-    mobileDescription: "Истории, авторы и IP из Казахстана для местной аудитории."
-  },
-  {
-    title: "Mobile-first формат",
-    description: "Короткие вертикальные сериалы, спроектированные под привычное мобильное потребление и быстрый вход в историю.",
-    mobileDescription: "Короткие вертикальные сериалы, созданные для смартфона."
-  },
-  {
-    title: "Региональный рост",
-    description: "Казахстан — стартовая площадка. Сильные IP могут дальше локализоваться и масштабироваться в Центральной Азии и на других рынках.",
-    mobileDescription: "Казахстан как стартовая площадка для Центральной Азии и других рынков."
-  }
+export const cabinetFeatures = [
+  { id: "analytics", icon: "analytics" },
+  { id: "payouts", icon: "dollar" },
+  { id: "manage", icon: "screen" },
+  { id: "money", icon: "trend" }
 ];
 
-export const whatCards = [
-  {
-    icon: "clapper",
-    title: "Контент создаётся под short-form поведение",
-    description: "Короткие сериалы с удержанием внимания и высокой досматриваемостью.",
-    mobileDescription: "Короткие сериалы с удержанием внимания."
-  },
-  {
-    icon: "search",
-    title: "Спрос можно проверять до масштабного производства",
-    description: "Реальные просмотры показывают потенциал ещё до больших инвестиций.",
-    mobileDescription: "Реальные просмотры показывают потенциал."
-  },
-  {
-    icon: "analytics",
-    title: "Платформа возвращает данные в контентный цикл",
-    description: "Инсайты из поведения зрителей улучшают каждый следующий проект.",
-    mobileDescription: "Инсайты улучшают следующий проект."
-  },
-  {
-    icon: "users",
-    title: "Партнёры получают дистрибуцию, аналитику и варианты монетизации",
-    description: "Гибкие модели сотрудничества и прозрачная экономика.",
-    mobileDescription: "Гибкие модели сотрудничества."
-  }
+export const partnershipTypes = [
+  { id: "person", icon: "users" },
+  { id: "company", icon: "building" }
 ];
 
-export const ecosystem = [
-  { icon: "clapper", title: "Fast Studio", description: "Быстрое производство локальных коротких сериалов: от идеи и сценария до готового релиза.", mobileDescription: "Быстрое производство локальных коротких сериалов: от идеи и сценария до релиза." },
-  { icon: "star", title: "Контент", description: "Собственные IP, локальные истории и партнёрские проекты." },
-  { icon: "screen", title: "Платформа", description: "Технологическая среда для просмотра, управления контентом и взаимодействия с аудиторией.", mobileDescription: "Среда для просмотра, управления контентом и взаимодействия с аудиторией." },
-  { icon: "trend", title: "Distribution", description: "Проверка и продвижение контента через short-form каналы.", mobileDescription: "Проверка и продвижение через short-form каналы, затем масштабирование сильных проектов." },
-  { icon: "analytics", title: "Аналитика", description: "Данные о просмотрах, удержании и реакциях аудитории." },
-  { icon: "dollar", title: "Монетизация", description: "Коммерческие модели для платформы, студий, авторов и партнёров." }
-];
-
-export const benefits = [
-  { icon: "play", title: "Дистрибуция", description: "Дополнительный канал выхода к аудитории.", mobileDescription: "Помогаем довести контент до широкой аудитории." },
-  { icon: "trend", title: "Тестирование спроса", description: "Понимание потенциала контента до масштабного запуска.", mobileDescription: "Понимание потенциала до масштабного запуска." },
-  { icon: "analytics", title: "Аналитика", description: "Просмотры, удержание и реакция аудитории." },
-  { icon: "dollar", title: "Монетизация", description: "Гибкие модели дохода и коммерческого партнёрства.", mobileDescription: "Гибкие модели дохода и партнёрства." },
-  { icon: "lightbulb", title: "Контентные инсайты", description: "Данные для следующих решений по развитию IP." },
-  { icon: "globe", title: "Региональный рост", description: "Потенциал масштабирования сильных историй за пределами локального рынка.", mobileDescription: "Потенциал масштабирования сильных историй." }
-];
-
-export const team = [
-  { name: "Индира Әбеева", role: "Founder & CTO", detail: "", image: "/public/assets/team-indira.png" },
-  { name: "Артём Костин", role: "CPO & CDO", detail: "", image: "/public/assets/team-artem.png" },
-  { name: "Arai Kussainova", role: "Co-founder Beyne Studio & CCO", detail: "", image: "/public/assets/team-arai.png" }
+export const applyBenefits = [
+  { id: "b1", icon: "screen" },
+  { id: "b2", icon: "analytics" },
+  { id: "b3", icon: "dollar" },
+  { id: "b4", icon: "users" }
 ];
 
 export const faq = [
   {
-    question: "Что именно представляет собой BeynePlay?",
-    answer: "BeynePlay — digital-платформа и экосистема вокруг коротких сериалов. Мы объединяем производство, контент, технологию, дистрибуцию, аналитику и монетизацию."
+    question: "Что можно разместить на BeynePlay?",
+    answer:
+      "Фильмы, сериалы, шоу и вертикальные сериалы — если у вас есть права на показ. На сайте каталог горизонтальный, в приложении удобно смотреть и вертикальный формат."
   },
   {
-    question: "Чем BeynePlay отличается от TikTok, YouTube Shorts и онлайн-кинотеатров?",
-    answer: "TikTok и Shorts — прежде всего каналы дистрибуции короткого контента, а традиционные OTT-сервисы строятся вокруг длинного видео. BeynePlay сфокусирован на сериализованных коротких историях и полном цикле работы с ними."
+    question: "Кто может стать партнёром?",
+    answer:
+      "Юридическое лицо или совершеннолетнее физическое лицо, у которого есть права на контент. Заявку рассматриваем индивидуально. Партнёрство начинается после подтверждения и оформления условий."
   },
   {
-    question: "Почему фокус именно на коротких сериалах?",
-    answer: "Потому что short-drama уже сформировалась как быстрорастущая mobile-first категория. Для нас это не просто формат просмотра, а отдельная контентная и коммерческая модель."
+    question: "Нужно ли быть из Казахстана?",
+    answer:
+      "Нет. Мы открыты к правообладателям из большинства стран. География показа и условия уточняются после заявки."
   },
   {
-    question: "Почему начинаем с Казахстана?",
-    answer: "Здесь у команды есть локальный контекст, понимание аудитории и возможность строить партнёрства с локальной индустрией. Казахстан для нас — стартовый рынок, а не конечная география."
+    question: "Что будет в кабинете?",
+    answer:
+      "Управление каталогом, аналитика просмотров, отчётность по начислениям и инструменты монетизации. Это партнёрский кабинет, а не «закрытая админка сайта»."
   },
   {
-    question: "Как студии и создатели контента могут работать с BeynePlay?",
-    answer: "Мы рассматриваем партнёрства вокруг производства, лицензирования, дистрибуции, аналитики и монетизации. Конкретная модель зависит от проекта, прав на контент и роли партнёра."
+    question: "Где смотреть зрителям?",
+    answer:
+      "На beyneplay.com и в приложении: App Store и Google Play. QR-коды на этой странице ведут сразу в магазины."
   },
   {
-    question: "Как BeynePlay планирует зарабатывать?",
-    answer: "Мы рассматриваем несколько моделей: платный доступ к контенту, партнёрские модели, лицензирование и другие форматы. Финальная комбинация будет валидироваться вместе с MVP и контентными тестами."
-  },
-  {
-    question: "На какой стадии сейчас находится проект?",
-    answer: "BeynePlay находится на pre-launch стадии: продукт разрабатывается, параллельно формируются контентный pipeline и первый пул партнёров."
-  },
-  {
-    question: "Когда планируется запуск MVP?",
-    answer: "MVP находится в разработке. Публичную дату запуска мы пока не фиксируем: сначала хотим подтвердить ключевые продуктовые и контентные гипотезы и подготовить первый контентный пул."
-  },
-  {
-    question: "Планируется ли выход за пределы Казахстана?",
-    answer: "Да. Стратегически Казахстан рассматривается как стартовая площадка для дальнейшего регионального масштабирования и экспорта сильных IP."
-  },
-  {
-    question: "С какими партнёрами мы хотим работать?",
-    answer: "Со студиями, продакшенами, авторами, правообладателями, медиа- и дистрибуционными партнёрами, технологическими компаниями, брендами и другими участниками локальной контентной индустрии."
-  },
-  {
-    question: "Рассматривает ли BeynePlay инвестиции?",
-    answer: "Да, мы открыты к диалогу с инвесторами, которые понимают digital entertainment, контентные платформы или региональные рынки и могут усилить проект не только капиталом, но и экспертизой и сетью."
-  },
-  {
-    question: "Как связаться с командой?",
-    answer: "Через Instagram, WhatsApp или Email: instagram.com/beyneplay, +7 776 010 0996 и info@beyneplay.com."
+    question: "Как с вами связаться?",
+    answer:
+      "Форма заявки, email info@beyneplay.com, WhatsApp +7 776 010 0996 или Instagram @beyneplay."
   }
 ];
