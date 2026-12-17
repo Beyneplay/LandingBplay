@@ -4,26 +4,153 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0b0d14" />
+    <meta name="robots" content="index, follow" />
     <meta
       name="description"
       content="BeynePlay — фильмы, сериалы и шоу. Скачайте приложение по QR и размещайте свой контент на платформе."
     />
+    <link rel="canonical" href="https://beyneplay.kz/" />
+    <link rel="alternate" hreflang="x-default" href="https://beyneplay.kz/" />
+    <link rel="alternate" hreflang="ru" href="https://beyneplay.kz/" />
+    <link rel="alternate" hreflang="kk" href="https://beyneplay.kz/?lang=kk" />
+    <link rel="alternate" hreflang="en" href="https://beyneplay.kz/?lang=en" />
+
+    <meta property="og:site_name" content="BeynePlay" />
+    <meta property="og:locale" content="ru_KZ" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://beyneplay.kz/" />
     <meta property="og:title" content="BeynePlay — смотрите и размещайте контент" />
     <meta
       property="og:description"
       content="Приложение в App Store и Google Play. Авторам и правообладателям — размещение, аналитика и монетизация."
     />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="/public/assets/logo-gradient.png" />
+    <meta property="og:image" content="https://beyneplay.kz/public/assets/og-image.jpg" />
+    <meta property="og:image:alt" content="BeynePlay" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BeynePlay — смотрите и размещайте контент" />
+    <meta
+      name="twitter:description"
+      content="Приложение в App Store и Google Play. Авторам и правообладателям — размещение, аналитика и монетизация."
+    />
+    <meta name="twitter:image" content="https://beyneplay.kz/public/assets/og-image.jpg" />
+
     <title>BeynePlay — фильмы, сериалы и шоу</title>
+    <link rel="icon" href="/public/assets/favicon.ico" sizes="any" />
     <link rel="icon" href="/public/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/public/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <script type="application/ld+json" id="seo-jsonld">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Что именно представляет собой BeynePlay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BeynePlay — платформа для фильмов, сериалов и шоу. На сайте каталог горизонтальный, в приложении тот же мир плюс вертикальные истории. Зрители смотрят, правообладатели размещают контент."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Чем BeynePlay отличается от TikTok, YouTube Shorts и онлайн-кинотеатров?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Лента клипов — это короткие ролики без полного каталога. Классический онлайн-кинотеатр строится вокруг длинного видео. У нас рядом кино, сериалы, шоу и вертикальный формат в приложении."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Почему в каталоге и фильмы, и вертикальные истории?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "На beyneplay.com удобно смотреть горизонтально: полнометражное кино, сериалы и шоу. В приложении к этому добавляются вертикальные сериалы — короткие истории под телефон."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Где смотреть зрителям?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "На beyneplay.com и в приложении: App Store и Google Play. QR-коды на этой странице открывают магазины сразу."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как студии и создатели контента могут работать с BeynePlay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Через заявку на этой странице. Нужны права на материал. Участвуют юридические лица и совершеннолетние физические лица. После рассмотрения помогаем с публикацией, аналитикой и аккуратной моделью дохода с просмотров."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как строится доход партнёра?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Вокруг просмотров на платформе, а не разовых размещений. Конкретные условия — после заявки и подтверждения партнёрства. Автоматических обещаний дохода нет."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Кто может стать партнёром?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Юридическое лицо или физическое лицо 18+, у которого есть права на контент. Заявку рассматриваем индивидуально."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Нужно ли быть из Казахстана?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Мы открыты к правообладателям из большинства стран. География показа и условия уточняются после заявки."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Что будет в кабинете партнёра?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Управление каталогом, аналитика просмотров, отчётность по начислениям и инструменты монетизации. Это рабочий кабинет партнёра, а не публичная админка сайта."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "С какими партнёрами вы работаете?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Со студиями, продакшенами, авторами и правообладателями — если есть права на показ. Модель сотрудничества зависит от проекта и роли партнёра."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как подать заявку и сколько ждать?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Заполните форму на этой странице. Ответ приходит на email в течение 3–5 рабочих дней. Партнёрство начинается после подтверждения и оформления условий."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как связаться с командой?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Форма заявки, email info@beyneplay.com, WhatsApp +7 776 010 0996 или Instagram @beyneplay."
+            }
+          }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&family=Noto+Sans:wght@400;700&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Thai:wght@400;700&family=Noto+Sans+Georgian:wght@400;700&family=Noto+Sans+Armenian:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/src/styles.css?v=rail2" />
+    <link rel="stylesheet" href="/src/styles.css?v=faq5" />
   </head>
   <body>
     <header class="site-header" data-header>
@@ -36,6 +163,7 @@
         <a href="#creators" data-i18n="nav.creators">Авторам</a>
         <a href="#cabinet" data-i18n="nav.cabinet">Кабинет</a>
         <a href="#apply" data-i18n="nav.apply">Заявка</a>
+        <a href="#faq" data-i18n="nav.faq">Вопросы</a>
         <a href="#contact" data-i18n="nav.contacts">Контакты</a>
       </nav>
       <div class="header-actions">
@@ -60,6 +188,7 @@
         <a href="#creators" data-i18n="nav.creators">Авторам</a>
         <a href="#cabinet" data-i18n="nav.cabinet">Кабинет</a>
         <a href="#apply" data-i18n="nav.apply">Заявка</a>
+        <a href="#faq" data-i18n="nav.faq">Вопросы</a>
         <a href="#contact" data-i18n="nav.contacts">Контакты</a>
         <a class="mobile-menu__cta" href="https://beyneplay.com" target="_blank" rel="noopener noreferrer" data-i18n="nav.watchSite">Смотреть на сайте</a>
       </nav>
@@ -234,6 +363,20 @@
         </div>
       </section>
 
+      <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2 id="faq-title" data-i18n="faq.title">Частые вопросы</h2>
+            <p data-i18n="faq.intro">Ключевые ответы о платформе, просмотре и партнёрстве.</p>
+          </div>
+          <div class="accordion reveal" data-render="faq"></div>
+          <div class="faq-cta reveal">
+            <p data-i18n="faq.cta">Готовы обсудить партнёрство?</p>
+            <a class="btn btn--primary" href="#apply" data-i18n="faq.ctaBtn">Стать партнёром</a>
+          </div>
+        </div>
+      </section>
+
       <section class="section contact" id="contact" aria-labelledby="contact-title">
         <div class="container contact__wrap reveal">
           <h2 id="contact-title" data-i18n="contact.title">Контакты</h2>
@@ -257,6 +400,7 @@
           <a href="#download" data-i18n="nav.download">Скачать</a>
           <a href="#creators" data-i18n="nav.creators">Авторам</a>
           <a href="#apply" data-i18n="nav.apply">Заявка</a>
+          <a href="#faq" data-i18n="nav.faq">Вопросы</a>
           <a href="https://beyneplay.com" target="_blank" rel="noopener noreferrer" data-i18n="nav.watch">Смотреть</a>
         </nav>
         <div class="footer__legal">
@@ -306,6 +450,6 @@
       </div>
     </div>
 
-    <script type="module" src="/src/main.js?v=dust1"></script>
+    <script type="module" src="/src/main.js?v=seo1"></script>
   </body>
 </html>

@@ -4,8 +4,9 @@ import {
   applyBenefits,
   cabinetFeatures,
   catalogFormats,
+  faq,
   partnershipTypes
-} from "./data.js?v=i18n2";
+} from "./data.js?v=seo1";
 import {
   getLocale,
   groupedLocales,
@@ -13,8 +14,9 @@ import {
   isRtl,
   setLocale,
   t
-} from "./i18n.js?v=i18n2";
+} from "./i18n.js?v=faq1";
 import { setupMagic } from "./magic.js?v=dust1";
+import { applySeo } from "./seo.js?v=seo1";
 
 const iconPaths = {
   analytics: '<path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M22 19V3"/>',
@@ -143,6 +145,57 @@ function renderApplyBenefits() {
       </span>
     </li>
   `).join("");
+}
+
+function renderFaq() {
+  const root = document.querySelector('[data-render="faq"]');
+  if (!root) return;
+  root.innerHTML = faq.map((item, index) => {
+    const expanded = index === 0;
+    return `
+      <div class="accordion-item">
+        <button class="accordion-button" type="button" aria-expanded="${expanded}" aria-controls="faq-panel-${index}" id="faq-button-${index}" data-faq-button>
+          <span class="accordion-button__mark" aria-hidden="true">${expanded ? "−" : "+"}</span>
+          <strong>${index + 1}. ${t(`faq.${item.id}Q`)}</strong>
+          <span class="accordion-button__chev" aria-hidden="true"></span>
+        </button>
+        <div class="accordion-panel${expanded ? " is-open" : ""}" id="faq-panel-${index}" role="region" aria-labelledby="faq-button-${index}">
+          <div><p>${t(`faq.${item.id}A`)}</p></div>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function setupFaq() {
+  const root = document.querySelector('[data-render="faq"]');
+  if (!root || root.dataset.faqBound) return;
+  root.dataset.faqBound = "true";
+
+  const closeItem = (button) => {
+    const panel = document.getElementById(button.getAttribute("aria-controls"));
+    button.setAttribute("aria-expanded", "false");
+    const mark = button.querySelector(".accordion-button__mark");
+    if (mark) mark.textContent = "+";
+    panel?.classList.remove("is-open");
+  };
+
+  root.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-faq-button]");
+    if (!button || !root.contains(button)) return;
+    const panel = document.getElementById(button.getAttribute("aria-controls"));
+    if (!panel) return;
+    const next = button.getAttribute("aria-expanded") !== "true";
+    if (next && window.matchMedia("(max-width: 767px)").matches) {
+      root.querySelectorAll("[data-faq-button]").forEach((item) => {
+        if (item !== button) closeItem(item);
+      });
+    }
+    button.setAttribute("aria-expanded", String(next));
+    const mark = button.querySelector(".accordion-button__mark");
+    if (mark) mark.textContent = next ? "−" : "+";
+    panel.classList.toggle("is-open", next);
+  });
 }
 
 function renderContacts() {
@@ -395,6 +448,7 @@ function applyLanguage() {
   applyStaticI18n();
   renderLangMenu();
   render();
+  applySeo();
 }
 
 function render() {
@@ -404,6 +458,7 @@ function render() {
   renderCabinet();
   renderPartnershipTypes();
   renderApplyBenefits();
+  renderFaq();
   renderContacts();
   normalizeContactLinks();
 }
@@ -413,6 +468,7 @@ applyLanguage();
 setupLangSwitcher();
 setupHeader();
 setupMobileMenu();
+setupFaq();
 setupReveal();
 setupCallbackModal();
 setupApplyForm();

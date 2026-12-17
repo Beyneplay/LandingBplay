@@ -1,3 +1,14 @@
+export const SITE = {
+  name: "BeynePlay",
+  legal: "VÉLOMORIS LLP",
+  origin: "https://beyneplay.kz",
+  platform: "https://beyneplay.com",
+  logo: "/public/assets/logo-gradient.png",
+  ogImage: "/public/assets/og-image.jpg",
+  city: "Astana",
+  country: "KZ"
+};
+
 export const CONTACTS = {
   instagram: "https://www.instagram.com/beyneplay/",
   whatsapp: "https://wa.me/77760100996",
@@ -50,34 +61,16 @@ export const applyBenefits = [
 ];
 
 export const faq = [
-  {
-    question: "Что можно разместить на BeynePlay?",
-    answer:
-      "Фильмы, сериалы, шоу и вертикальные сериалы — если у вас есть права на показ. На сайте каталог горизонтальный, в приложении удобно смотреть и вертикальный формат."
-  },
-  {
-    question: "Кто может стать партнёром?",
-    answer:
-      "Юридическое лицо или совершеннолетнее физическое лицо, у которого есть права на контент. Заявку рассматриваем индивидуально. Партнёрство начинается после подтверждения и оформления условий."
-  },
-  {
-    question: "Нужно ли быть из Казахстана?",
-    answer:
-      "Нет. Мы открыты к правообладателям из большинства стран. География показа и условия уточняются после заявки."
-  },
-  {
-    question: "Что будет в кабинете?",
-    answer:
-      "Управление каталогом, аналитика просмотров, отчётность по начислениям и инструменты монетизации. Это партнёрский кабинет, а не «закрытая админка сайта»."
-  },
-  {
-    question: "Где смотреть зрителям?",
-    answer:
-      "На beyneplay.com и в приложении: App Store и Google Play. QR-коды на этой странице ведут сразу в магазины."
-  },
-  {
-    question: "Как с вами связаться?",
-    answer:
-      "Форма заявки, email info@beyneplay.com, WhatsApp +7 776 010 0996 или Instagram @beyneplay."
-  }
+  { id: "what" },
+  { id: "vs" },
+  { id: "formats" },
+  { id: "watch" },
+  { id: "studios" },
+  { id: "money" },
+  { id: "who" },
+  { id: "geo" },
+  { id: "cabinet" },
+  { id: "partners" },
+  { id: "apply" },
+  { id: "contact" }
 ];

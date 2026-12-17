@@ -197,7 +197,7 @@ p {
 .desktop-nav {
   display: flex;
   justify-content: center;
-  gap: 22px;
+  gap: 16px;
 }
 
 .desktop-nav a,
@@ -591,6 +591,10 @@ html[lang="hy"] body { font-family: "Noto Sans Armenian", var(--font); }
   .hero-rail__track {
     animation: none;
   }
+
+  .accordion-panel {
+    transition: none;
+  }
 }
 
 .qr-row {
@@ -961,6 +965,116 @@ html[lang="hy"] body { font-family: "Noto Sans Armenian", var(--font); }
   padding: 56px 22px;
 }
 
+.accordion {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.012));
+}
+
+.accordion-item + .accordion-item {
+  border-top: 1px solid var(--color-line);
+}
+
+.accordion-button {
+  width: 100%;
+  min-height: 74px;
+  display: grid;
+  grid-template-columns: 28px 1fr 18px;
+  gap: 14px;
+  align-items: center;
+  padding: 18px 22px;
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  text-align: start;
+  cursor: pointer;
+}
+
+.accordion-button__mark {
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(107, 92, 255, 0.16);
+  color: #c4b8ff;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.accordion-button[aria-expanded="true"] .accordion-button__mark {
+  background: var(--color-cta);
+  color: #fff;
+}
+
+.accordion-button strong {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.accordion-button__chev {
+  width: 8px;
+  height: 8px;
+  justify-self: end;
+  border-right: 1.5px solid var(--color-dim);
+  border-bottom: 1.5px solid var(--color-dim);
+  transform: rotate(45deg);
+  transition: transform 220ms var(--ease);
+}
+
+.accordion-button[aria-expanded="true"] .accordion-button__chev {
+  transform: rotate(-135deg);
+}
+
+.accordion-button:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 260ms var(--ease), opacity 260ms var(--ease);
+}
+
+.accordion-panel.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-panel > div {
+  overflow: hidden;
+}
+
+.accordion-panel p {
+  margin: 0;
+  padding: 0 44px 22px 64px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.faq-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  margin-top: 22px;
+  padding: 16px 22px;
+  border: 1px solid rgba(107, 92, 255, 0.28);
+  border-radius: var(--radius-lg);
+  background: rgba(107, 92, 255, 0.06);
+}
+
+.faq-cta p {
+  margin: 0;
+}
+
 .contact__wrap {
   text-align: center;
 }
@@ -1172,5 +1286,14 @@ html[lang="hy"] body { font-family: "Noto Sans Armenian", var(--font); }
   .apply-types__grid,
   .apply-form__row {
     grid-template-columns: 1fr;
+  }
+
+  .accordion-button {
+    padding: 16px 16px;
+    gap: 10px;
+  }
+
+  .accordion-panel p {
+    padding: 0 16px 18px 54px;
   }
 }

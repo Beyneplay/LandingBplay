@@ -1,11 +1,13 @@
 {
   "name": "BeynePlay",
   "short_name": "BeynePlay",
-  "description": "Short stories. Endless worlds.",
+  "description": "BeynePlay — фильмы, сериалы и шоу. Смотрите в приложении и на сайте, размещайте свой контент.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#08090a",
-  "theme_color": "#08090a",
+  "background_color": "#0b0d14",
+  "theme_color": "#0b0d14",
+  "lang": "ru",
+  "dir": "ltr",
   "icons": [
     {
       "src": "/public/assets/android-chrome-192x192.png",

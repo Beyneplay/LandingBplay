@@ -1,4 +1,4 @@
-import { LOCALES, messages } from "./locales.js?v=i18n2";
+import { LOCALES, messages } from "./locales.js?v=faq1";
 
 const STORAGE_KEY = "beyneplay.lang";
 
