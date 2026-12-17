@@ -4,7 +4,7 @@ export const SITE = {
   origin: "https://beyneplay.kz",
   platform: "https://beyneplay.com",
   logo: "/public/assets/logo-gradient.png",
-  ogImage: "/public/assets/og-image.jpg",
+  ogImage: "/public/assets/og-card.jpg",
   city: "Astana",
   country: "KZ"
 };
